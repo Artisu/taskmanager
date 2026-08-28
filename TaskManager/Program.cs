@@ -21,7 +21,7 @@ namespace TaskManager
                 }
                 catch(Exception ex)
                 {
-                    Console.WriteLine(ex);
+                    Console.WriteLine(ex.Message);
                     Console.WriteLine(" - Failed to load data, new file will be created.\n");
                 }
             }
