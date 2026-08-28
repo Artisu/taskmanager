@@ -1,2 +1,2 @@
 # Task Manager
-That's a simple task manager that has a few features, such as: Add Task, List Tasks, Complete Task and Delete Task. It also includes a simple JSON saving system, backing up your task list after every change.
+That's a simple CLI task manager that has a few features, such as: Add Task, List Tasks, Complete Task and Delete Task. It also includes a simple JSON saving system, backing up your task list after every change.
